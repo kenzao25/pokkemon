@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "name": "pokemoon-metadata",
+  "builds": [
+    {
+      "src": "src/index.js",
+      "use": "@vercel/node",
+      "config": {
+        "includeFiles": ["public/**", "src/**"]
+      }
+    }
+  ],
+  "routes": [
+    {
+      "src": "/(.*)",
+      "dest": "src/index.js"
+    }
+  ],
+  "env": {
+    "BASE_URL": "https://pokemoon-metadata.vercel.app"
+  },
+  "headers": [
+    {
+      "source": "/images/(.*).svg",
+      "headers": [
+        { "key": "Content-Type",  "value": "image/svg+xml" },
+        { "key": "Cache-Control", "value": "public, max-age=86400, s-maxage=86400" }
+      ]
+    },
+    {
+      "source": "/metadata/(.*)",
+      "headers": [
+        { "key": "Access-Control-Allow-Origin", "value": "*" },
+        { "key": "Cache-Control", "value": "public, max-age=3600, s-maxage=3600" }
+      ]
+    }
+  ]
+}

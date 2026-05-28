@@ -1,0 +1,225 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="400" height="560" viewBox="0 0 400 560" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <defs>
+    <!-- Card background gradient -->
+    <linearGradient id="cardBg4" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%"   stop-color="#451a03" />
+      <stop offset="100%" stop-color="#1c0900" />
+    </linearGradient>
+
+    <!-- Accent glow gradient -->
+    <radialGradient id="centerGlow4" cx="50%" cy="45%" r="45%">
+      <stop offset="0%"   stop-color="#fbbf24" stop-opacity="0.75" />
+      <stop offset="100%" stop-color="#1c0900"  stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Card border gradient -->
+    <linearGradient id="borderGrad4" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%"   stop-color="#f59e0b" stop-opacity="0.9" />
+      <stop offset="50%"  stop-color="#fbbf24"   stop-opacity="1.0" />
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0.9" />
+    </linearGradient>
+
+    <!-- Inner shine -->
+    <linearGradient id="shine4" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%"   stop-color="#ffffff" stop-opacity="0.08" />
+      <stop offset="50%"  stop-color="#ffffff" stop-opacity="0.02" />
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.1" />
+    </linearGradient>
+
+    <!-- Symbol glow filter -->
+    <filter id="symbolGlow4" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="28" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <!-- Text glow -->
+    <filter id="textGlow4">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="3" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <!-- Card clip -->
+    <clipPath id="cardClip4">
+      <rect width="400" height="560" rx="24" ry="24" />
+    </clipPath>
+  </defs>
+
+  <!-- ── CARD BODY ── -->
+  <g clip-path="url(#cardClip4)">
+
+    <!-- Background -->
+    <rect width="400" height="560" fill="url(#cardBg4)" />
+
+    <!-- Center glow -->
+    <rect width="400" height="560" fill="url(#centerGlow4)" />
+
+    <!-- Inner shine -->
+    <rect width="400" height="560" fill="url(#shine4)" />
+
+    <!-- Stars background -->
+    <circle cx="325" cy="174" r="0.6" fill="#ffffff" opacity="0.42" />
+    <circle cx="47" cy="178" r="0.8" fill="#ffffff" opacity="0.14" />
+    <circle cx="61" cy="310" r="1.5" fill="#ffffff" opacity="0.26" />
+    <circle cx="73" cy="230" r="1.9" fill="#ffffff" opacity="0.46" />
+    <circle cx="299" cy="2" r="0.8" fill="#ffffff" opacity="0.10" />
+    <circle cx="191" cy="446" r="0.7" fill="#ffffff" opacity="0.38" />
+    <circle cx="61" cy="278" r="1" fill="#ffffff" opacity="0.26" />
+    <circle cx="231" cy="186" r="0.6" fill="#ffffff" opacity="0.46" />
+    <circle cx="283" cy="238" r="1.1" fill="#ffffff" opacity="0.10" />
+    <circle cx="303" cy="398" r="1.7" fill="#ffffff" opacity="0.46" />
+    <circle cx="141" cy="42" r="1.1" fill="#ffffff" opacity="0.18" />
+    <circle cx="87" cy="102" r="1.4" fill="#ffffff" opacity="0.22" />
+    <circle cx="229" cy="258" r="0.6" fill="#ffffff" opacity="0.26" />
+    <circle cx="321" cy="254" r="1.2" fill="#ffffff" opacity="0.22" />
+    <circle cx="259" cy="298" r="1" fill="#ffffff" opacity="0.10" />
+    <circle cx="57" cy="314" r="1.1" fill="#ffffff" opacity="0.38" />
+    <circle cx="277" cy="498" r="1.2" fill="#ffffff" opacity="0.18" />
+    
+
+    <!-- Floating orbs (Epic+) -->
+    <circle cx="60" cy="170" r="16" fill="#fbbf24" opacity="0.16">
+      <animate attributeName="opacity" values="0.05;0.22999999999999998;0.05" dur="2s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="330" cy="130" r="16" fill="#fbbf24" opacity="0.16">
+      <animate attributeName="opacity" values="0.05;0.22999999999999998;0.05" dur="2s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="80" cy="430" r="16" fill="#fbbf24" opacity="0.16">
+      <animate attributeName="opacity" values="0.05;0.22999999999999998;0.05" dur="4s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- ── TOP HEADER ── -->
+    <!-- Header bar -->
+    <rect x="0" y="0" width="400" height="64" fill="#1c0900" opacity="0.6" />
+    <!-- Header bottom line -->
+    <rect x="0" y="63" width="400" height="1" fill="#f59e0b" opacity="0.4" />
+
+    <!-- Card name -->
+    <text
+      x="24" y="40"
+      font-family="Georgia, serif"
+      font-size="18"
+      font-weight="bold"
+      fill="#fde68a"
+      filter="url(#textGlow4)"
+    >Legendary Moon Card</text>
+
+    <!-- Chain badge -->
+    <rect x="300" y="16" width="82" height="28" rx="14" fill="#f59e0b" opacity="0.25" />
+    <rect x="300" y="16" width="82" height="28" rx="14" fill="none" stroke="#f59e0b" stroke-width="1" opacity="0.6" />
+    <text x="341" y="34" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#fbbf24" text-anchor="middle">⬟ BASE</text>
+
+    <!-- ── MAIN ILLUSTRATION AREA ── -->
+    <rect x="20" y="80" width="360" height="260" rx="16" fill="#1c0900" opacity="0.4" />
+    <rect x="20" y="80" width="360" height="260" rx="16" fill="none" stroke="#f59e0b" stroke-width="1" opacity="0.3" />
+
+    <!-- Large central symbol -->
+    <text
+      x="200" y="240"
+      font-family="Apple Color Emoji, Segoe UI Emoji, sans-serif"
+      font-size="110"
+      text-anchor="middle"
+      dominant-baseline="middle"
+      filter="url(#symbolGlow4)"
+    >⭐</text>
+
+    <!-- Rarity ring around symbol -->
+    <circle cx="200" cy="230" r="85" fill="none" stroke="#f59e0b" stroke-width="1.5" stroke-dasharray="8 4" opacity="0.4" />
+    <circle cx="200" cy="230" r="70" fill="none" stroke="#fbbf24" stroke-width="0.5" opacity="0.3" />
+
+    <!-- Sparkles (Legendary+) -->
+    <text x="40" y="110" font-size="14" text-anchor="middle" fill="#fde68a" opacity="0.6">
+      ✦
+      <animate attributeName="opacity" values="0.2;0.8;0.2" dur="1.5s" repeatCount="indefinite"/>
+    </text>
+    <text x="355" y="95" font-size="14" text-anchor="middle" fill="#fde68a" opacity="0.6">
+      ✦
+      <animate attributeName="opacity" values="0.2;0.8;0.2" dur="1.9s" repeatCount="indefinite"/>
+    </text>
+    <text x="30" y="480" font-size="14" text-anchor="middle" fill="#fde68a" opacity="0.6">
+      ✦
+      <animate attributeName="opacity" values="0.2;0.8;0.2" dur="2.3s" repeatCount="indefinite"/>
+    </text>
+    <text x="365" y="470" font-size="14" text-anchor="middle" fill="#fde68a" opacity="0.6">
+      ✦
+      <animate attributeName="opacity" values="0.2;0.8;0.2" dur="2.7s" repeatCount="indefinite"/>
+    </text>
+    <text x="195" y="75" font-size="14" text-anchor="middle" fill="#fde68a" opacity="0.6">
+      ✦
+      <animate attributeName="opacity" values="0.2;0.8;0.2" dur="3.1s" repeatCount="indefinite"/>
+    </text>
+
+    <!-- ── RARITY BANNER ── -->
+    <rect x="20" y="356" width="360" height="36" rx="8" fill="#f59e0b" opacity="0.15" />
+    <rect x="20" y="356" width="360" height="36" rx="8" fill="none" stroke="#f59e0b" stroke-width="1" opacity="0.5" />
+
+    <text x="169" y="378" font-size="10" fill="#fde68a" opacity="0.8">★</text><text x="185" y="378" font-size="10" fill="#fde68a" opacity="0.8">★</text><text x="201" y="378" font-size="10" fill="#fde68a" opacity="0.8">★</text><text x="217" y="378" font-size="10" fill="#fde68a" opacity="0.8">★</text>
+
+    <text
+      x="200" y="379"
+      font-family="Arial, sans-serif"
+      font-size="13"
+      font-weight="bold"
+      fill="#fbbf24"
+      text-anchor="middle"
+      letter-spacing="4"
+      filter="url(#textGlow4)"
+    >LEGENDARY</text>
+
+    <!-- ── STATS SECTION ── -->
+    <!-- Stats background -->
+    <rect x="20" y="406" width="360" height="110" rx="12" fill="#1c0900" opacity="0.5" />
+    <rect x="20" y="406" width="360" height="110" rx="12" fill="none" stroke="#f59e0b" stroke-width="1" opacity="0.2" />
+
+    <!-- Stat: Boost -->
+    <rect x="32" y="418" width="106" height="40" rx="8" fill="#f59e0b" opacity="0.12" />
+    <text x="85" y="433" font-family="Arial, sans-serif" font-size="10" fill="#fbbf24" text-anchor="middle" opacity="0.7">BOOST</text>
+    <text x="85" y="450" font-family="Arial Black, sans-serif" font-size="15" font-weight="900" fill="#fde68a" text-anchor="middle">5.0x</text>
+
+    <!-- Stat: APR -->
+    <rect x="147" y="418" width="106" height="40" rx="8" fill="#f59e0b" opacity="0.12" />
+    <text x="200" y="433" font-family="Arial, sans-serif" font-size="10" fill="#fbbf24" text-anchor="middle" opacity="0.7">BASE APR</text>
+    <text x="200" y="450" font-family="Arial Black, sans-serif" font-size="15" font-weight="900" fill="#fde68a" text-anchor="middle">500%</text>
+
+    <!-- Stat: Price -->
+    <rect x="262" y="418" width="106" height="40" rx="8" fill="#f59e0b" opacity="0.12" />
+    <text x="315" y="433" font-family="Arial, sans-serif" font-size="10" fill="#fbbf24" text-anchor="middle" opacity="0.7">PRICE</text>
+    <text x="315" y="450" font-family="Arial Black, sans-serif" font-size="13" font-weight="900" fill="#fde68a" text-anchor="middle">2,000 PMN</text>
+
+    <!-- Supply row -->
+    <text x="200" y="487" font-family="Arial, sans-serif" font-size="11" fill="#fbbf24" text-anchor="middle" opacity="0.6">MAX SUPPLY</text>
+    <text x="200" y="505" font-family="Arial Black, sans-serif" font-size="16" font-weight="900" fill="#fde68a" text-anchor="middle">2,000</text>
+
+    <!-- ── FOOTER ── -->
+    <rect x="0" y="527" width="400" height="33" fill="#1c0900" opacity="0.7" />
+    <rect x="0" y="527" width="400" height="1" fill="#f59e0b" opacity="0.3" />
+    <text x="200" y="548" font-family="Arial, sans-serif" font-size="11" fill="#f59e0b" text-anchor="middle" letter-spacing="2" opacity="0.8">POKEMOON • BASE CHAIN • #4</text>
+
+  </g>
+
+  <!-- ── OUTER BORDER ── -->
+  <rect x="2" y="2" width="396" height="556" rx="23" ry="23"
+    fill="none"
+    stroke="url(#borderGrad4)"
+    stroke-width="2.5"
+    opacity="0.9"
+  />
+
+  <!-- Corner accents -->
+  
+  <!-- TL -->
+  <path d="M 24 4 L 4 4 L 4 24" fill="none" stroke="#f59e0b" stroke-width="2" opacity="0.6" stroke-linecap="round"/>
+  <!-- TR -->
+  <path d="M 376 4 L 396 4 L 396 24" fill="none" stroke="#f59e0b" stroke-width="2" opacity="0.6" stroke-linecap="round"/>
+  <!-- BL -->
+  <path d="M 24 556 L 4 556 L 4 536" fill="none" stroke="#f59e0b" stroke-width="2" opacity="0.6" stroke-linecap="round"/>
+  <!-- BR -->
+  <path d="M 376 556 L 396 556 L 396 536" fill="none" stroke="#f59e0b" stroke-width="2" opacity="0.6" stroke-linecap="round"/>
+
+</svg>
